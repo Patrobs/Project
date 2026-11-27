@@ -1,0 +1,25 @@
+SIMIK SUCOFINDO - UPDATE 11 AGUSTUS 2026
+
+Perubahan utama:
+- QR Code / Barcode label barang
+- Stok masuk-keluar FIFO per batch
+- Expiry date dan pengingat bahan
+- Filter stok minimum
+- Notifikasi stok minimum
+- Email procurement + dukungan webhook WhatsApp API
+- Budgeting / cost tracking per divisi
+- Peminjaman alat non-habis pakai
+- Audit trail CREATE/UPDATE/DELETE + login/logout
+- Jadwal maintenance inventaris
+- Dashboard ringkasan kontrol inventaris
+
+Update database existing:
+1. php artisan optimize:clear
+2. php artisan migrate
+3. php artisan inventory:check-alerts
+4. php artisan serve
+
+Untuk scheduler otomatis saat demo/development:
+php artisan schedule:work
+
+JANGAN gunakan php artisan migrate:fresh pada database yang sudah berisi data.
